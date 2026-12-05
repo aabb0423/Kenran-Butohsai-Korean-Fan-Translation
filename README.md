@@ -4,7 +4,7 @@
 
 **2.0에는 1.0의 한글화가 모두 들어 있습니다.** 1.0으로 플레이하던 분도 일본판 원본 ISO에 2.0을 한 번만 적용하면 됩니다.
 
-작업자: snowyegret, aabb0423
+작업자: [snowyegret](https://github.com/snowyegret23) · [aabb0423](https://github.com/aabb0423)
 
 ## xdeltaUI로 패치하기
 

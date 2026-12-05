@@ -2,7 +2,6 @@
 
 『현란무답제』는 2005년 PS2로 나온 실시간 드라마 시뮬레이션입니다. 화성의 바다를 항해하는 잠수함 ‘새벽의 배’에서 승무원들과 생활하고, 전투가 벌어지면 수중 전투 기체 RB를 타고 출격합니다. [개발사 작품 소개](https://www.alfasystem.net/game/kenran/) · [게임 소개 기사](https://game.watch.impress.co.jp/docs/20040705/kenran.htm)
 
-**2.0에는 1.0의 한글화가 모두 들어 있습니다.** 1.0으로 플레이하던 분도 일본판 원본 ISO에 2.0을 한 번만 적용하면 됩니다.
 
 작업자: [snowyegret](https://github.com/snowyegret23) · [aabb0423](https://github.com/aabb0423)
 
